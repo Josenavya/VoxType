@@ -1,0 +1,11 @@
+{
+  "name": "tailor-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack Tailor Management System by Nakheeran Goopal",
+  "scripts": {
+    "install-all": "npm install --prefix server && npm install --prefix client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "start": "npm run server & npm run client"
+  }
+}
